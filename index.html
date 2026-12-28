@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AdTage — Precision Ads That Drive Real Business Growth</title>
+  <meta name="description" content="Run high-performance campaigns across Video, OTT, and Connected TV — powered by data, optimized for ROI. Performance marketing, programmatic ads, and CTV advertising." />
+  <meta name="keywords" content="performance marketing, video advertising, CTV ads, programmatic advertising, OTT ads, connected TV, digital advertising" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ═══════════════════════ NAVBAR ═══════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="20" cy="20" r="18" stroke="#F36428" stroke-width="2.5" />
+          <path d="M12 28L20 12L28 28" stroke="#F36428" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+          <line x1="15" y1="23" x2="25" y2="23" stroke="#F36428" stroke-width="2" stroke-linecap="round" />
+        </svg>
+        <span>Ad<span class="accent">Vantage</span></span>
+      </a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#funnel" class="nav-link">Ad Funnel</a></li>
+        <li><a href="#products" class="nav-link">Products</a></li>
+        <li><a href="#why-us" class="nav-link">Why Choose Us</a></li>
+        <li><a href="#faq" class="nav-link">FAQ</a></li>
+        <li><a href="#contact" class="nav-link nav-cta-link">Get Started</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════ HERO ═══════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-effects">
+      <div class="hero-grid-lines"></div>
+      <div class="hero-glow hero-glow--1"></div>
+      <div class="hero-glow hero-glow--2"></div>
+      <div class="hero-glow hero-glow--3"></div>
+      <canvas id="particleCanvas"></canvas>
+    </div>
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge reveal">
+          <span class="badge-dot"></span>
+          AI-Powered Ad Technology
+        </div>
+        <h1 class="hero-title reveal">
+          Precision Ads That Drive<br />
+          <span class="gradient-text">Real Business Growth</span>
+        </h1>
+        <p class="hero-subtitle reveal">
+          Run high-performance campaigns across Video, OTT, and Connected TV — powered by data, optimized for ROI.
+        </p>
+        <div class="hero-cta-group reveal">
+          <a href="#contact" class="btn btn-primary" id="heroCta1">
+            <span>Start Campaign</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <a href="#contact" class="btn btn-outline" id="heroCta2">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>Book Free Strategy Call</span>
+          </a>
+        </div>
+        <div class="hero-stats reveal">
+          <div class="hero-stat">
+            <span class="hero-stat-number" data-target="500" data-suffix="M+">0</span>
+            <span class="hero-stat-label">Impressions Delivered</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-number" data-target="10" data-suffix="x">0</span>
+            <span class="hero-stat-label">Average ROAS</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-number" data-target="200" data-suffix="+">0</span>
+            <span class="hero-stat-label">Brands Served</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="hero-infographic">
+          <!-- Central Hub -->
+          <div class="infographic-center">
+            <div class="center-pulse"></div>
+            <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/><line x1="2" y1="12" x2="22" y2="12"/></svg>
+          </div>
+          <!-- Orbiting Nodes -->
+          <div class="orbit-ring orbit-ring--1">
+            <div class="orbit-node node-device" style="--angle:0deg" title="Mobile">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+            </div>
+            <div class="orbit-node node-device" style="--angle:120deg" title="Laptop">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="2" y1="20" x2="22" y2="20"/></svg>
+            </div>
+            <div class="orbit-node node-device" style="--angle:240deg" title="TV">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="15" rx="2" ry="2"/><polyline points="17 2 12 7 7 2"/></svg>
+            </div>
+          </div>
+          <div class="orbit-ring orbit-ring--2">
+            <div class="orbit-node node-action" style="--angle:45deg" title="Play (Video Ads)">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="#F36428" stroke="none"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            </div>
+            <div class="orbit-node node-action" style="--angle:135deg" title="QR (CTV)">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="8" height="8" rx="1"/><rect x="14" y="2" width="8" height="8" rx="1"/><rect x="2" y="14" width="8" height="8" rx="1"/><rect x="14" y="14" width="4" height="4" rx="0.5"/><rect x="20" y="14" width="2.5" height="2.5" rx="0.5"/><rect x="14" y="20" width="2.5" height="2.5" rx="0.5"/><rect x="20" y="20" width="2.5" height="2.5" rx="0.5"/></svg>
+            </div>
+            <div class="orbit-node node-action" style="--angle:225deg" title="Growth">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <div class="orbit-node node-action" style="--angle:315deg" title="AI Target">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+            </div>
+          </div>
+          <!-- Data Flow Lines -->
+          <div class="data-flow-line line-1"></div>
+          <div class="data-flow-line line-2"></div>
+          <div class="data-flow-line line-3"></div>
+          <div class="data-flow-line line-4"></div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>Scroll to explore</span>
+      <div class="scroll-arrow">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ ABOUT ═══════════════════════ -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">About Us</span>
+        <h2 class="section-title">Who We Are</h2>
+        <p class="section-subtitle">A decade of transforming digital advertising with data-driven precision and creative excellence.</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-card glass-card reveal">
+          <div class="about-card-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <h3 class="about-card-number" data-target="10" data-suffix="+">0</h3>
+          <p class="about-card-label">Years of Experience</p>
+          <p class="about-card-desc">Deep expertise in performance marketing, video, and CTV advertising ecosystems.</p>
+        </div>
+        <div class="about-card glass-card reveal">
+          <div class="about-card-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+          </div>
+          <h3 class="about-card-number" data-target="200" data-suffix="+">0</h3>
+          <p class="about-card-label">Brands Served</p>
+          <p class="about-card-desc">Trusted by 200+ brands across verticals — from startups to Fortune 500 enterprises.</p>
+        </div>
+        <div class="about-card glass-card reveal">
+          <div class="about-card-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+          </div>
+          <h3 class="about-card-number" data-target="30" data-suffix="+">0</h3>
+          <p class="about-card-label">Countries Reached</p>
+          <p class="about-card-desc">Multi-country campaign management with localized targeting and compliance.</p>
+        </div>
+        <div class="about-card glass-card reveal">
+          <div class="about-card-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+          <h3>AI-Powered</h3>
+          <p class="about-card-label">Targeting & Optimization</p>
+          <p class="about-card-desc">Machine learning algorithms for real-time bid optimization and audience segmentation.</p>
+        </div>
+      </div>
+      <!-- Infographic row -->
+      <div class="about-infographic reveal">
+        <div class="infographic-flow">
+          <div class="flow-step">
+            <div class="flow-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83 2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 112.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06a1.65 1.65 0 00-.33 1.82V9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg>
+            </div>
+            <span>Data Collection</span>
+          </div>
+          <div class="flow-connector">
+            <svg width="40" height="12" viewBox="0 0 40 12"><path d="M0 6h36m-4-4l4 4-4 4" stroke="#F36428" stroke-width="1.5" fill="none"/></svg>
+          </div>
+          <div class="flow-step">
+            <div class="flow-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+            </div>
+            <span>AI Targeting</span>
+          </div>
+          <div class="flow-connector">
+            <svg width="40" height="12" viewBox="0 0 40 12"><path d="M0 6h36m-4-4l4 4-4 4" stroke="#F36428" stroke-width="1.5" fill="none"/></svg>
+          </div>
+          <div class="flow-step">
+            <div class="flow-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="1.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <span>Campaign Launch</span>
+          </div>
+          <div class="flow-connector">
+            <svg width="40" height="12" viewBox="0 0 40 12"><path d="M0 6h36m-4-4l4 4-4 4" stroke="#F36428" stroke-width="1.5" fill="none"/></svg>
+          </div>
+          <div class="flow-step">
+            <div class="flow-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="1.5"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+            </div>
+            <span>Optimization</span>
+          </div>
+          <div class="flow-connector">
+            <svg width="40" height="12" viewBox="0 0 40 12"><path d="M0 6h36m-4-4l4 4-4 4" stroke="#F36428" stroke-width="1.5" fill="none"/></svg>
+          </div>
+          <div class="flow-step">
+            <div class="flow-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="1.5"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <span>Growth & Scale</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ SERVICES ═══════════════════════ -->
+  <section class="section services" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">What We Do</span>
+        <h2 class="section-title">Our Services</h2>
+        <p class="section-subtitle">End-to-end advertising solutions engineered for measurable performance across every screen.</p>
+      </div>
+      <div class="services-carousel" id="servicesCarousel">
+        <div class="carousel-track" id="servicesTrack">
+          <!-- Card 1 -->
+          <div class="service-card glass-card reveal">
+            <div class="service-card-glow"></div>
+            <div class="service-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="1.5"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <h3>Performance Marketing</h3>
+            <p>CPL, CPA, CPS models tailored to your goals. Every dollar tracked, every conversion measured.</p>
+            <ul class="service-features">
+              <li>ROI-focused campaigns</li>
+              <li>Real-time bid management</li>
+              <li>Multi-channel attribution</li>
+            </ul>
+          </div>
+          <!-- Card 2 -->
+          <div class="service-card glass-card reveal">
+            <div class="service-card-glow"></div>
+            <div class="service-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="1.5"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
+            </div>
+            <h3>Video Advertising</h3>
+            <p>YouTube, OTT, in-stream & out-stream video ads that captivate and convert across platforms.</p>
+            <ul class="service-features">
+              <li>High VTR optimization</li>
+              <li>Pre-roll & mid-roll</li>
+              <li>YouTube TrueView & Bumper</li>
+            </ul>
+          </div>
+          <!-- Card 3 -->
+          <div class="service-card glass-card reveal">
+            <div class="service-card-glow"></div>
+            <div class="service-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="1.5"><rect x="2" y="7" width="20" height="15" rx="2" ry="2"/><polyline points="17 2 12 7 7 2"/></svg>
+            </div>
+            <h3>Connected TV (CTV)</h3>
+            <p>Full-screen, non-skippable ads on premium CTV inventory with interactive QR-based engagement.</p>
+            <ul class="service-features">
+              <li>Premium CTV inventory</li>
+              <li>QR-based interaction</li>
+              <li>Household targeting</li>
+            </ul>
+          </div>
+          <!-- Card 4 -->
+          <div class="service-card glass-card reveal">
+            <div class="service-card-glow"></div>
+            <div class="service-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            </div>
+            <h3>Programmatic Advertising</h3>
+            <p>Real-time bidding powered by AI for precision targeting at scale across formats and platforms.</p>
+            <ul class="service-features">
+              <li>RTB & private deals</li>
+              <li>AI-driven targeting</li>
+              <li>Cross-format reach</li>
+            </ul>
+          </div>
+          <!-- Card 5 -->
+          <div class="service-card glass-card reveal">
+            <div class="service-card-glow"></div>
+            <div class="service-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="1.5"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+            </div>
+            <h3>Mobile & App Marketing</h3>
+            <p>Drive app installs, engagement, and retargeting with precision mobile campaigns.</p>
+            <ul class="service-features">
+              <li>App install campaigns</li>
+              <li>Deep-link retargeting</li>
+              <li>In-app placements</li>
+            </ul>
+          </div>
+          <!-- Card 6 -->
+          <div class="service-card glass-card reveal">
+            <div class="service-card-glow"></div>
+            <div class="service-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+            </div>
+            <h3>Rich Media Ads</h3>
+            <p>Interactive, gamified creatives that break through the noise and drive engagement.</p>
+            <ul class="service-features">
+              <li>HTML5 creatives</li>
+              <li>Gamified ad experiences</li>
+              <li>Interactive formats</li>
+            </ul>
+          </div>
+        </div>
+        <div class="carousel-controls">
+          <button class="carousel-btn carousel-btn--prev" id="servicesPrev" aria-label="Previous service">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <div class="carousel-dots" id="servicesDots"></div>
+          <button class="carousel-btn carousel-btn--next" id="servicesNext" aria-label="Next service">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ AD FUNNEL ═══════════════════════ -->
+  <section class="section funnel" id="funnel">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Strategy</span>
+        <h2 class="section-title">The Ad Funnel</h2>
+        <p class="section-subtitle">A full-funnel approach designed to move your audience from first impression to loyal customer.</p>
+      </div>
+      <div class="funnel-timeline">
+        <div class="funnel-line"></div>
+        <div class="funnel-step reveal" data-step="1">
+          <div class="funnel-step-marker">
+            <span>01</span>
+          </div>
+          <div class="funnel-step-content glass-card">
+            <div class="funnel-step-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+            </div>
+            <h3>Awareness</h3>
+            <p>Build massive reach through OTT, Video, and CTV campaigns. Get your brand in front of millions on premium screens.</p>
+            <div class="funnel-tags">
+              <span class="tag">OTT</span>
+              <span class="tag">Video</span>
+              <span class="tag">CTV</span>
+            </div>
+          </div>
+        </div>
+        <div class="funnel-step reveal" data-step="2">
+          <div class="funnel-step-marker">
+            <span>02</span>
+          </div>
+          <div class="funnel-step-content glass-card">
+            <div class="funnel-step-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            </div>
+            <h3>Consideration</h3>
+            <p>Engage your audience with rich media, interactive formats, and compelling creatives that drive consideration.</p>
+            <div class="funnel-tags">
+              <span class="tag">Rich Media</span>
+              <span class="tag">Engagement</span>
+            </div>
+          </div>
+        </div>
+        <div class="funnel-step reveal" data-step="3">
+          <div class="funnel-step-marker">
+            <span>03</span>
+          </div>
+          <div class="funnel-step-content glass-card">
+            <div class="funnel-step-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+            </div>
+            <h3>Conversion</h3>
+            <p>Retarget high-intent users with performance ads. Drive clicks, installs, and purchases with optimized CPA campaigns.</p>
+            <div class="funnel-tags">
+              <span class="tag">Retargeting</span>
+              <span class="tag">Performance</span>
+            </div>
+          </div>
+        </div>
+        <div class="funnel-step reveal" data-step="4">
+          <div class="funnel-step-marker">
+            <span>04</span>
+          </div>
+          <div class="funnel-step-content glass-card">
+            <div class="funnel-step-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="1.5"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+            </div>
+            <h3>Optimization</h3>
+            <p>Continuous analytics, KPI dashboards, and AI-powered optimization to maximize every campaign dollar.</p>
+            <div class="funnel-tags">
+              <span class="tag">Analytics</span>
+              <span class="tag">KPI Dashboards</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ PRODUCTS ═══════════════════════ -->
+  <section class="section products" id="products">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Technology</span>
+        <h2 class="section-title">Our Products</h2>
+        <p class="section-subtitle">Proprietary ad-tech products built to give you an unfair adtage in digital advertising.</p>
+      </div>
+      <div class="products-carousel" id="productsCarousel">
+        <div class="carousel-track" id="productsTrack">
+          <div class="product-card glass-card reveal">
+            <div class="product-card-badge">AI</div>
+            <div class="product-icon">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="1.2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/><line x1="12" y1="2" x2="12" y2="6"/><line x1="12" y1="18" x2="12" y2="22"/><line x1="2" y1="12" x2="6" y2="12"/><line x1="18" y1="12" x2="22" y2="12"/></svg>
+            </div>
+            <h3>AI Targeting Platform</h3>
+            <p>Contextual + behavioral targeting powered by machine learning. Reach the right user at the right moment.</p>
+            <a href="#contact" class="product-link">Learn More →</a>
+          </div>
+          <div class="product-card glass-card reveal">
+            <div class="product-card-badge">Analytics</div>
+            <div class="product-icon">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="1.2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/><polyline points="6 9 10 13 14 9 18 13"/></svg>
+            </div>
+            <h3>Campaign Analytics Dashboard</h3>
+            <p>Real-time reporting with granular insights. Track impressions, clicks, conversions, and ROAS in one view.</p>
+            <a href="#contact" class="product-link">Learn More →</a>
+          </div>
+          <div class="product-card glass-card reveal">
+            <div class="product-card-badge">DMP</div>
+            <div class="product-icon">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="1.2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+            </div>
+            <h3>Audience Intelligence Engine</h3>
+            <p>Predictive audience segmentation. Build lookalike models and discover high-value user cohorts.</p>
+            <a href="#contact" class="product-link">Learn More →</a>
+          </div>
+          <div class="product-card glass-card reveal">
+            <div class="product-card-badge">CTV</div>
+            <div class="product-icon">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="1.2"><rect x="2" y="7" width="20" height="15" rx="2" ry="2"/><polyline points="17 2 12 7 7 2"/><rect x="8" y="12" width="8" height="6" rx="1"/></svg>
+            </div>
+            <h3>CTV Ad Builder</h3>
+            <p>Create interactive CTV ad formats with QR overlays, shoppable elements, and dynamic creatives.</p>
+            <a href="#contact" class="product-link">Learn More →</a>
+          </div>
+        </div>
+        <div class="carousel-controls">
+          <button class="carousel-btn carousel-btn--prev" id="productsPrev" aria-label="Previous product">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <div class="carousel-dots" id="productsDots"></div>
+          <button class="carousel-btn carousel-btn--next" id="productsNext" aria-label="Next product">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ WHY CHOOSE US ═══════════════════════ -->
+  <section class="section why-us" id="why-us">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Adtage</span>
+        <h2 class="section-title">Why Choose Us</h2>
+        <p class="section-subtitle">The competitive edge your advertising strategy has been missing.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-card reveal">
+          <div class="why-card-icon">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+          </div>
+          <h3>99%+ Brand Safety</h3>
+          <p>Industry-leading brand safety measures with premium inventory verification and fraud protection.</p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-card-icon">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="1.5"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          </div>
+          <h3>Transparent Reporting</h3>
+          <p>Real-time dashboards with complete transparency. No hidden fees, no black-box metrics.</p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-card-icon">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+          <h3>AI Optimization Engine</h3>
+          <p>Machine learning that gets smarter with every impression. Continuous campaign optimization 24/7.</p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-card-icon">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <h3>Cross-Platform Reach</h3>
+          <p>Mobile, Web, OTT, CTV — reach your audience wherever they are, on every device and screen.</p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-card-icon">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="1.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <h3>Creative + Media In-House</h3>
+          <p>End-to-end capabilities. Strategy, creatives, media buying, and analytics all under one roof.</p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-card-icon">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="1.5"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <h3>Dedicated Account Team</h3>
+          <p>Hands-on support with a dedicated strategist, analyst, and creative lead for every account.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ PRICING ═══════════════════════ -->
+  <section class="section pricing" id="pricing">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Plans</span>
+        <h2 class="section-title">Subscription Plans</h2>
+        <p class="section-subtitle">Flexible plans designed to scale with your business. Start small, grow big.</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="pricing-card glass-card reveal">
+          <div class="pricing-tier">Starter</div>
+          <div class="pricing-desc">For small businesses & startups</div>
+          <div class="pricing-price">
+            <span class="price-currency">$</span>
+            <span class="price-amount">1,499</span>
+            <span class="price-period">/month</span>
+          </div>
+          <ul class="pricing-features">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Campaign setup & launch
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              1 platform (YouTube or Display)
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Monthly performance reports
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Basic optimization
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Email support
+            </li>
+          </ul>
+          <a href="#contact" class="btn btn-outline btn-block" id="pricingStarter">Get Started</a>
+        </div>
+        <div class="pricing-card glass-card pricing-card--featured reveal">
+          <div class="pricing-popular">Most Popular</div>
+          <div class="pricing-tier">Growth</div>
+          <div class="pricing-desc">For scaling brands</div>
+          <div class="pricing-price">
+            <span class="price-currency">$</span>
+            <span class="price-amount">3,999</span>
+            <span class="price-period">/month</span>
+          </div>
+          <ul class="pricing-features">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Multi-platform campaigns
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Video + Display + CTV
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Weekly optimization & reports
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              AI targeting engine access
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Dedicated account manager
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Creative consultation
+            </li>
+          </ul>
+          <a href="#contact" class="btn btn-primary btn-block" id="pricingGrowth">Get Started</a>
+        </div>
+        <div class="pricing-card glass-card reveal">
+          <div class="pricing-tier">Enterprise</div>
+          <div class="pricing-desc">Custom solutions for large brands</div>
+          <div class="pricing-price">
+            <span class="price-amount">Custom</span>
+          </div>
+          <ul class="pricing-features">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              All platforms & formats
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Full-funnel strategy
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Real-time analytics dashboard
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Creative production team
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Dedicated pod (strategist + analyst)
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              SLA-backed performance
+            </li>
+          </ul>
+          <a href="#contact" class="btn btn-outline btn-block" id="pricingEnterprise">Get Custom Plan</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ FAQ ═══════════════════════ -->
+  <section class="section faq" id="faq">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Questions</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-subtitle">Got questions? We've got answers. If you don't find what you need, reach out — we're happy to help.</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item glass-card reveal" id="faq1">
+          <button class="faq-question" aria-expanded="false">
+            <span>What is programmatic advertising?</span>
+            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Programmatic advertising uses automated technology and algorithms to buy and sell digital ad space in real-time. Instead of manual negotiations, our AI engine bids on impressions across thousands of publishers in milliseconds — ensuring your ads reach the right audience at the right price.</p>
+          </div>
+        </div>
+        <div class="faq-item glass-card reveal" id="faq2">
+          <button class="faq-question" aria-expanded="false">
+            <span>How do CTV ads work?</span>
+            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Connected TV (CTV) ads are served on internet-connected television devices like Smart TVs, Roku, Apple TV, and Fire Stick. These are typically full-screen, non-skippable ads that deliver a premium, TV-like experience with the targeting precision of digital — including household-level targeting and interactive QR code overlays.</p>
+          </div>
+        </div>
+        <div class="faq-item glass-card reveal" id="faq3">
+          <button class="faq-question" aria-expanded="false">
+            <span>What budget is required to get started?</span>
+            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>We recommend a minimum media spend of $5,000/month for meaningful results, though we've designed our Starter plan for businesses beginning at $1,499/month in management fees. During our free strategy call, we'll recommend the optimal budget allocation based on your goals, industry, and target market.</p>
+          </div>
+        </div>
+        <div class="faq-item glass-card reveal" id="faq4">
+          <button class="faq-question" aria-expanded="false">
+            <span>How do you measure campaign performance?</span>
+            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>We track every metric that matters: impressions, click-through rates (CTR), video completion rates (VCR), cost per acquisition (CPA), return on ad spend (ROAS), and custom KPIs specific to your business. Your dedicated dashboard provides real-time visibility into all campaign performance data.</p>
+          </div>
+        </div>
+        <div class="faq-item glass-card reveal" id="faq5">
+          <button class="faq-question" aria-expanded="false">
+            <span>Do you provide creative services?</span>
+            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Yes! We have an in-house creative team that produces everything from static banners and rich media ads to video creatives and interactive CTV formats. Creative production is included in our Growth and Enterprise plans, and available as an add-on for Starter plans.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ CONTACT ═══════════════════════ -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="contact-wrapper">
+        <div class="contact-info reveal">
+          <span class="section-tag">Let's Talk</span>
+          <h2 class="section-title">Launch Your Next Campaign</h2>
+          <p>Ready to drive measurable results? Fill out the form and our strategy team will get back to you within 24 hours with a custom plan.</p>
+          <div class="contact-details">
+            <div class="contact-detail">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <span>hello@adtage-ads.com</span>
+            </div>
+            <div class="contact-detail">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              <span>+1 (555) 987-6543</span>
+            </div>
+            <div class="contact-detail">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F36428" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>New York · London · Singapore</span>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form glass-card reveal" id="contactForm">
+          <div class="form-group">
+            <label for="contactName">Full Name</label>
+            <input type="text" id="contactName" name="name" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="contactEmail">Email Address</label>
+            <input type="email" id="contactEmail" name="email" placeholder="john@company.com" required />
+          </div>
+          <div class="form-group">
+            <label for="contactBudget">Monthly Budget</label>
+            <select id="contactBudget" name="budget" required>
+              <option value="" disabled selected>Select your budget range</option>
+              <option value="5k-10k">$5,000 – $10,000</option>
+              <option value="10k-25k">$10,000 – $25,000</option>
+              <option value="25k-50k">$25,000 – $50,000</option>
+              <option value="50k-100k">$50,000 – $100,000</option>
+              <option value="100k+">$100,000+</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="contactGoal">Campaign Goal</label>
+            <select id="contactGoal" name="goal" required>
+              <option value="" disabled selected>What's your primary goal?</option>
+              <option value="brand-awareness">Brand Awareness</option>
+              <option value="lead-generation">Lead Generation</option>
+              <option value="app-installs">App Installs</option>
+              <option value="sales">Sales & Conversions</option>
+              <option value="video-views">Video Views</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block" id="contactSubmit">
+            <span>Launch My Campaign</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ FOOTER ═══════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo">
+            <svg class="logo-icon" viewBox="0 0 40 40" fill="none">
+              <circle cx="20" cy="20" r="18" stroke="#F36428" stroke-width="2.5"/>
+              <path d="M12 28L20 12L28 28" stroke="#F36428" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <line x1="15" y1="23" x2="25" y2="23" stroke="#F36428" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            <span>Ad<span class="accent">Vantage</span></span>
+          </a>
+          <p>Precision advertising powered by data, AI, and creative excellence. Driving measurable growth across every screen.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="LinkedIn" class="social-link">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="#" aria-label="Twitter" class="social-link">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="#" aria-label="Instagram" class="social-link">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" aria-label="YouTube" class="social-link">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Performance Marketing</a></li>
+            <li><a href="#services">Video Advertising</a></li>
+            <li><a href="#services">Connected TV (CTV)</a></li>
+            <li><a href="#services">Programmatic Ads</a></li>
+            <li><a href="#services">Mobile Marketing</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:hello@adtage-ads.com">hello@adtage-ads.com</a></li>
+            <li><a href="tel:+15559876543">+1 (555) 987-6543</a></li>
+            <li><a href="#contact">Book a Strategy Call</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 AdTage. All rights reserved. Built for performance.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky mobile CTA -->
+  <div class="mobile-sticky-cta" id="mobileCta">
+    <a href="#contact" class="btn btn-primary btn-block">
+      <span>Start Campaign</span>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+    </a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
