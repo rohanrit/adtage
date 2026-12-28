@@ -21,3 +21,6 @@ A modern, responsive HTML template for a digital advertising platform specializi
 - FAQ accordion
 - Contact & CTA sections
 - Modern styling with Fraunces and Poppins fonts
+
+### Template Screenshot
+<img width="1872" height="9042" alt="adtage-2026-12-28-23_27_43" src="https://github.com/user-attachments/assets/fb7607fa-1a0c-4a5f-b0ad-a7a19eee9a74" />
